@@ -1,0 +1,81 @@
+package ru.psbank.testit.dashboard
+
+object Projects {
+    const val DSIT = "ДСИТ"
+    const val DRBP = "ДРБП"
+    const val DSIT_DRBP = "ДСИТ+ДРБП"
+    const val NO_DEPARTMENT = "Без автоматизации"
+
+    private val projectDepartments: Map<String, String> = mapOf(
+        "997678"  to DSIT_DRBP,
+        "8312"    to DSIT,
+        "8304"    to DSIT,
+        "296"     to DSIT,
+        "873687"  to DSIT,
+        "8314"    to NO_DEPARTMENT,
+        "8320"    to DRBP,
+        "379097"  to DRBP,
+        "431143"  to DRBP,
+        "8370"    to DSIT,
+        "8214"    to DSIT,
+        "8330"    to DSIT,
+        "1293052" to DSIT_DRBP,
+        "8406"    to DRBP,
+        "328401"  to DRBP,
+        "159564"  to DSIT,
+        "8308"    to DRBP,
+        "8326"    to DSIT,
+        "8280"    to DSIT,
+        "298"     to NO_DEPARTMENT,
+        "412542"  to DRBP,
+        "941591"  to DSIT,
+        "54149"   to DSIT,
+        "81304"   to DSIT,
+        "807200"  to DSIT,
+        "462922"  to DRBP,
+        "898310"  to DRBP,
+        "8286"    to DSIT,
+        "8248"    to DRBP,
+        "1057125" to DSIT,
+        "901704"  to DSIT,
+        "901696"  to DSIT,
+        "8292"    to DRBP,
+        "81307"   to DSIT,
+        "874029"  to DSIT,
+        "897968"  to DSIT,
+        "1289181" to DSIT,
+        "8342"    to DSIT,
+        "8250"    to DRBP,
+        "8332"    to DSIT,
+        "8256"    to DRBP,
+        "282"     to DSIT,
+        "901711"  to DSIT,
+        "941601"  to DSIT,
+        "8432"    to DSIT,
+        "286"     to NO_DEPARTMENT,
+        "1121900" to DSIT,
+        "105475"  to DSIT,
+        "82296"   to DSIT,
+        "8324"    to NO_DEPARTMENT,
+        "901689"  to DSIT,
+        "1050508" to DRBP,
+        "1050526" to DRBP,
+        "974911"  to DSIT,
+        "1708866" to DSIT,
+        "8260"    to DSIT,
+        "156495"  to DSIT,
+        "8223"    to DSIT,
+        "8296"    to DSIT,
+        "8298"    to NO_DEPARTMENT,
+        "1991160" to NO_DEPARTMENT,
+        "1451"    to DSIT,
+        "8274"    to DRBP,
+        "1120305" to DSIT,
+        "8266"    to DRBP,
+        "105451"  to DSIT,
+    )
+
+    val identifiers: List<String> = projectDepartments.keys.toList()
+
+    fun departmentOf(projectId: String): String = projectDepartments[projectId] ?: NO_DEPARTMENT
+}

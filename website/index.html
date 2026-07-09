@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статистика TestIT</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="page-header">
+        <div class="page-header-main">
+            <h1>Статистика TestIT</h1>
+            <div class="generated-at" id="generated-at"></div>
+        </div>
+        <div class="filters">
+            <div class="department-picker">
+                <span>Зона ответственности за АТ</span>
+                <div id="department-select"></div>
+            </div>
+            <div class="project-picker">
+                <span>Проект</span>
+                <div id="project-select"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="project-view" class="project-view"></div>
+    </main>
+
+    <script src="assets/app.js"></script>
+</body>
+</html>

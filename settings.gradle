@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        maven { url "https://nexus-external.psbnk.msk.ru/repository/maven-public/" }
+        maven { url "https://nexus-internal.headoffice.psbank.local/repository/retail_mobile_release/" }
+        // retail_mobile_dev можно подключить только временно на своей машине для разработки новых версий библиотек.
+        // maven { url "https://nexus-internal.headoffice.psbank.local/repository/retail_mobile_dev/" }
+        // Локальный мавен можно подключить только временно на своей машине для разработки новых версий библиотек.
+        // mavenLocal()
+    }
+}
+
+rootProject.name = "testit-dashboard"
